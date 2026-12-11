@@ -1,0 +1,4 @@
+node_modules/
+dist/
+ripperdoc-prototypes.html
+.DS_Store
